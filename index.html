@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Menü · Kahramanmaraşlı Ökkeş Usta</title>
+<meta name="description" content="Kahramanmaraşlı Ökkeş Usta Kellepaça · Kebap & Çorba menüsü ve fiyatları.">
+<meta name="theme-color" content="#B5552F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' rx='2' fill='%23B5552F'/%3E%3Cpath d='M5 1.2l1 2.4 2.6.2-2 1.7.6 2.5L5 6.6 2.8 8l.6-2.5-2-1.7 2.6-.2z' fill='%23F3E9D8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600;1,700&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3E9D8;--panel:#F8F0E3;--t:#B5552F;--td:#8C3A1E;--ink:#3B2418;--mut:#8A7462;--hair:#DCC7A6;--cr:#FBF1E2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--ink);font-family:'EB Garamond',Georgia,serif;font-size:17px;line-height:1.3;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+/* başlık */
+header{text-align:center;padding:30px 16px 18px;position:relative}
+header .hat{width:56px;margin:0 auto 4px}
+.k{font-family:Cinzel;font-weight:700;letter-spacing:.32em;font-size:12px;color:var(--t);padding-left:.32em}
+h1{font-family:Cinzel;font-weight:900;font-size:clamp(38px,11vw,60px);line-height:1;margin:4px 0 6px;letter-spacing:.01em}
+.slog{font-family:Parisienne,cursive;font-size:24px}
+.orn{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px auto 0;width:200px}
+.orn i{flex:1;height:1px;background:var(--t);opacity:.6}
+.orn svg{width:12px;height:12px}
+.badges{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+.badges span{font-style:italic;font-weight:600;font-size:14px;border:1px solid rgba(181,85,47,.5);border-radius:99px;padding:3px 12px;color:var(--td)}
+/* menü çubuğu */
+nav{position:sticky;top:0;z-index:5;background:rgba(243,233,216,.96);backdrop-filter:blur(6px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+nav .in{display:flex;gap:6px;overflow-x:auto;padding:9px 12px;max-width:720px;margin:0 auto;scrollbar-width:none}
+nav .in::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:6px 13px;border-radius:99px;border:1px solid var(--hair);background:var(--panel);white-space:nowrap}
+nav a.on{background:var(--t);border-color:var(--t);color:var(--cr)}
+/* bölüm şeridi */
+.ban{margin:30px 0 14px;text-align:center}
+.ban .r{position:relative;margin:0 auto;max-width:440px;background:linear-gradient(180deg,#C2633A,#A64A26);color:var(--cr);clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,18px 100%,0 50%);padding:9px 34px}
+.ban .r b{font-style:italic;font-weight:700;font-size:25px;letter-spacing:.01em}
+.ban .e{font-family:Cinzel;font-weight:600;font-size:11px;letter-spacing:.3em;color:var(--t);margin-top:7px;padding-left:.3em}
+/* alt başlık */
+.sl{display:flex;align-items:baseline;gap:8px;margin:22px 0 4px}
+.sl svg{width:12px;height:12px;flex:none;align-self:center}
+.sl .t{font-family:Cinzel;font-weight:700;letter-spacing:.14em;font-size:15px;color:var(--t)}
+.sl .e{font-style:italic;color:var(--mut);font-size:14px}
+.sl .ln{flex:1;height:1px;background:var(--hair);align-self:center}
+/* liste */
+.lt{display:grid;align-items:center}
+.lt .hd{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-family:Cinzel;font-weight:700;font-size:10px;letter-spacing:.06em;color:var(--td);padding:6px 0 5px;border-bottom:1.5px solid var(--t);line-height:1.15}
+.lt .hd small{display:block;font-family:'EB Garamond';font-weight:500;letter-spacing:0;font-size:11px;color:var(--mut);text-transform:none}
+.lt .hd.first{border-bottom:1.5px solid var(--t);align-self:stretch}
+.lt .nm,.lt .pr{border-bottom:1px solid var(--hair);align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:9px 0}
+.lt .nm{padding-right:8px}
+.lt .n{font-weight:600;font-size:18px;line-height:1.15}
+.lt .en{font-style:italic;color:var(--mut);font-size:14px;line-height:1.2;margin-top:1px}
+.lt .pr{text-align:center;font-weight:700;font-size:18px;color:var(--td)}
+.lt .pr.na{color:#C9B394;font-weight:500}
+/* içecek satırı */
+.dr{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--hair);padding:9px 0}
+.dr .n{flex:1;font-weight:600;font-size:18px}
+.dr small{font-size:12px;color:var(--t);font-weight:600;margin-left:6px}
+.dr i{font-size:14px;color:var(--mut);margin-left:6px}
+.dr .p{font-weight:700;font-size:18px;color:var(--td)}
+/* çorba kartı */
+.cards{display:grid;gap:14px}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:14px;box-shadow:0 2px 8px rgba(59,36,24,.06)}
+.card .top{display:flex;gap:14px;align-items:center}
+.card .ring{width:104px;height:104px;flex:none;border-radius:50%;overflow:hidden;border:3px solid var(--cr);box-shadow:0 0 0 1.5px var(--t),0 4px 10px rgba(59,36,24,.2)}
+.card .ring img{width:100%;height:100%;object-fit:cover}
+.card .cn{font-family:Cinzel;font-weight:700;font-size:20px;line-height:1.1}
+.card .ce{font-style:italic;color:var(--mut);font-size:15px;margin-top:2px}
+.card ul{list-style:none;margin-top:7px}
+.card li{display:flex;gap:6px;align-items:flex-start;font-size:14.5px;line-height:1.25;margin-top:3px}
+.card li svg{width:11px;height:11px;flex:none;margin-top:3px}
+.prow{display:flex;margin-top:12px;border-top:1px solid var(--hair);padding-top:9px}
+.prow>div{flex:1;text-align:center}
+.prow>div+div{border-left:1px solid var(--hair)}
+.prow .l{font-family:Cinzel;font-weight:700;font-size:10px;letter-spacing:.05em;color:var(--td)}
+.prow .g{font-size:11.5px;color:var(--mut);font-style:italic}
+.prow .v{font-weight:700;font-size:21px;margin-top:1px}
+.v small,.fp small{font-size:.65em;margin-left:2px}
+.note{text-align:center;font-style:italic;color:var(--mut);font-size:14px;margin-top:10px}
+/* öne çıkan */
+.feat{border-radius:14px;overflow:hidden;background:linear-gradient(160deg,#B5552F,#8C3A1E);color:var(--cr);box-shadow:0 4px 14px rgba(59,36,24,.18)}
+.feat .ph{aspect-ratio:16/10;overflow:hidden}.feat .ph img{width:100%;height:100%;object-fit:cover}
+.feat .pn{padding:16px 18px 14px;position:relative}
+.feat .kick{font-family:Cinzel;font-weight:600;font-size:10.5px;letter-spacing:.3em;display:flex;align-items:center;gap:8px;opacity:.9}
+.feat .kick i{width:22px;height:1px;background:currentColor}
+.feat .fn{font-weight:700;font-size:32px;line-height:1.05;margin-top:5px}
+.feat .fe{font-style:italic;font-size:15px;opacity:.9}
+.feat .fd{font-size:15.5px;margin-top:8px;opacity:.95}
+.feat ul{list-style:none;margin-top:8px}
+.feat li{font-style:italic;font-weight:600;font-size:15.5px;display:flex;gap:8px;align-items:center;margin-top:4px}
+.feat li:before{content:"";width:6px;height:6px;border:1.5px solid var(--cr);transform:rotate(45deg);flex:none}
+.fp{display:flex;border-top:1px solid rgba(251,241,226,.35);margin-top:12px;padding-top:9px}
+.fp>div{flex:1;display:flex;align-items:baseline;justify-content:space-between;gap:6px;padding:0 4px}
+.fp>div+div{border-left:1px solid rgba(251,241,226,.35);padding-left:12px}
+.fp .l{font-family:Cinzel;font-weight:700;font-size:10.5px;letter-spacing:.06em}
+.fp .g{font-size:12px;opacity:.8;font-style:italic}
+.fp .v{font-weight:700;font-size:26px}
+/* fotoğraflı kart */
+.card2{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/8;margin:18px 0 4px;box-shadow:0 3px 10px rgba(59,36,24,.15)}
+.card2 img{width:100%;height:100%;object-fit:cover}
+.card2 .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 12px;background:linear-gradient(180deg,rgba(40,22,14,0),rgba(40,22,14,.85));color:var(--cr)}
+.card2 b{font-weight:700;font-size:21px;display:block}.card2 i{font-size:14.5px;opacity:.92}
+.cta{margin-top:18px;border:1px solid rgba(181,85,47,.55);border-radius:14px;padding:18px;text-align:center}
+.cta .a{font-style:italic;font-weight:600;font-size:19px;color:var(--t)}
+.cta .b{font-family:Parisienne,cursive;font-size:24px;margin-top:2px}
+/* alt */
+footer{margin-top:36px;background:linear-gradient(160deg,#B5552F,#8C3A1E);color:var(--cr);text-align:center;padding:26px 16px calc(26px + env(safe-area-inset-bottom))}
+footer .scr{font-family:Parisienne,cursive;font-size:34px}
+footer .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+footer a{color:var(--td);background:var(--cr);text-decoration:none;font-weight:700;font-size:16px;border-radius:99px;padding:9px 16px;display:inline-flex;gap:7px;align-items:center}
+footer a svg{width:17px;height:17px}
+footer .l{font-size:13.5px;opacity:.85}
+</style>
+</head>
+<body>
+<header>
+ <svg class="hat" viewBox="100 0 40 20"><path d="M104,15 C96,15 96,5 104,5.6 C104,-1 114,-2 120,2 C126,-2 136,-1 136,5.6 C144,5 144,15 136,15 Z M105,15 L105,18 L135,18 L135,15" fill="none" stroke="#B5552F" stroke-width="1.4" transform="translate(0 1)"/></svg>
+ <div class="k">KAHRAMANMARAŞLI</div>
+ <h1>ÖKKEŞ USTA</h1>
+ <div class="slog">Lezzet Her Zaman Yanınızda</div>
+ <div class="orn"><i></i><svg viewBox="0 0 10 10" id="st"></svg><i></i></div>
+ <div class="badges"><span>Geleneksel Lezzetlerin Buluşma Noktası</span><span>Taze · Lezzetli · Doğal</span></div>
+</header>
+<nav><div class="in" id="nav"></div></nav>
+<main class="wrap" id="m"></main>
+<footer>
+ <div class="scr">Afiyet Olsun</div>
+ <div class="btns">
+  <a href="https://search.google.com/local/writereview?placeid=ChIJyybxPQDdyhQRbplpmKxA84c" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>Bizi Puanlayın</a>
+  <a href="https://www.instagram.com/okkesustarestoran/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>Instagram</a>
+  <a href="menu.pdf" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h11l3 3v15H5z"/><path d="M8.5 9h7M8.5 13h7M8.5 17h4"/></svg>PDF Menü</a>
+ </div>
+ <div class="l">Fiyatlar Türk Lirası (₺) cinsindendir · Prices in Turkish Lira</div>
+</footer>
+<script>
+const fmt=v=>String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+function star8(cx,cy,r,fill){let p='';for(let i=0;i<16;i++){const a=Math.PI*2*i/16-Math.PI/2,rr=i%2?r*.62:r;p+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(2)+','+(cy+rr*Math.sin(a)).toFixed(2)}return `<path d="${p}Z" fill="${fill}"/>`}
+const S8=`<svg viewBox="0 0 10 10">${star8(5,5,4.8,'#B5552F')}${star8(5,5,1.9,'#F3E9D8')}</svg>`;
+document.getElementById('st').innerHTML=star8(5,5,4.8,'#B5552F')+star8(5,5,1.9,'#F3E9D8');
+const chk=`<svg viewBox="0 0 10 10"><path d="M1.5 5.4l2.3 2.3L8.6 2.4" fill="none" stroke="#B5552F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const up=s=>s.toLocaleUpperCase('tr-TR');
+const ban=(id,t,e)=>`<section id="${id}"><div class="ban"><div class="r"><b>${t}</b></div><div class="e">${up(e)}</div></div>`;
+const sl=(t,e)=>`<div class="sl">${S8}<span class="t">${up(t)}</span><span class="e">${e}</span><span class="ln"></span></div>`;
+function list(cols,rows,w=58){let h=`<div class="lt" style="grid-template-columns:1fr repeat(${cols.length},${w}px)"><div class="hd first"></div>${cols.map(([l,s])=>`<div class="hd">${up(l)}${s?`<small>${s}</small>`:''}</div>`).join('')}`;
+ for(const [tr,en,ps] of rows)h+=`<div class="nm"><div class="n">${tr}</div><div class="en">${en}</div></div>`+ps.map(v=>v==null?`<div class="pr na">—</div>`:`<div class="pr">${fmt(v)}</div>`).join('');return h+`</div>`}
+const dr=([t,v,e,p])=>`<div class="dr"><div class="n">${t}${v?`<small>${v}</small>`:''}<i>${e}</i></div><div class="p">${fmt(p)} ₺</div></div>`;
+const card2=(img,t,c,pos)=>`<div class="card2"><img loading="lazy" src="${img}" alt="${t}" style="object-position:${pos||'50% 50%'}"><div class="cap"><b>${t}</b><i>${c}</i></div></div>`;
+function feat(o){return `<div class="feat"><div class="ph"><img src="${o.img}" alt="${o.n}" style="object-position:${o.pos||'50% 50%'}"></div><div class="pn"><div class="kick"><i></i>${up(o.k)}</div><div class="fn">${o.n}</div><div class="fe">${o.e}</div><div class="fd">${o.d}</div><ul>${o.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <div class="fp">${o.p.map(([l,g,v])=>`<div><div><div class="l">${up(l)}</div>${g?`<div class="g">${g}</div>`:''}</div><div class="v">${fmt(v)}<small>₺</small></div></div>`).join('')}</div></div></div>`}
+const SC=[["Az","50 gr"],["1 Porsiyon","90 gr"],["1,5 Porsiyon","140 gr"],["Duble","180 gr"]];
+function scard(d){const cols=d.cols||SC;let pr='';d.p.forEach((v,k)=>{if(v==null)return;pr+=`<div><div class="l">${up(cols[k][0])}</div><div class="g">${cols[k][1]}</div><div class="v">${fmt(v)}<small>₺</small></div></div>`});
+ return `<div class="card"><div class="top"><div class="ring"><img loading="lazy" src="${d.img}" alt="${d.tr}" style="object-position:${d.pos||'50% 50%'}"></div><div><div class="cn">${d.tr}</div><div class="ce">${d.en}</div><ul>${d.b.map(x=>`<li>${chk}<span>${x}</span></li>`).join('')}</ul></div></div><div class="prow">${pr}</div></div>`}
+
+const SOUPS=[
+ {tr:"Beyran",en:"Spicy lamb & rice soup",img:"img/26.jpg",pos:"50% 62%",p:[280,430,590,790],b:["Doğal kolajen deposudur.","Bağışıklık sistemini zırh gibi korur.","Gün boyu tükenmez enerji verir.","Soğuk havalarda vücudu ısıtır."]},
+ {tr:"Kelle Paça",en:"Lamb's head soup",img:"img/25.jpg",p:[250,390,550,730],b:["Bağışıklık sistemini güçlendirir.","Kemik ve eklem sağlığını destekler.","Cilt ve saç sağlığına katkı sağlar.","Protein ve kolajen kaynağıdır."]},
+ {tr:"Gerdan",en:"Lamb neck soup",img:"img/s_gerdan.jpg",p:[280,430,590,790],b:["Kas ve kemik gelişimini destekler.","Protein açısından zengindir.","Vücudu zinde tutar.","Bağışıklığı güçlendirir."]},
+ {tr:"Tuzlama Damar",en:"Tuzlama · lamb offal soup",img:"img/s_tuzlama.jpg",p:[250,390,550,730],b:["Mineral ve protein kaynağıdır.","Uzun süre tok tutar.","Güç ve enerji verir.","Bağışıklığı destekler."]},
+ {tr:"Ayak Paça",en:"Lamb trotter soup",img:"img/s_ayak.jpg",p:[280,430,590,790],b:["Eklem ve kemik sağlığını destekler.","Doğal kolajen içerir.","Cilt yenilenmesine yardımcı olur.","Bağışıklığı güçlendirir."]},
+ {tr:"Karışık Paça",en:"Mixed head & trotter soup",img:"img/s_karisik.jpg",p:[350,560,770,null],b:["Kolajen ve protein bir arada.","Eklemleri ve kemikleri destekler.","Uzun süre tok tutar.","Güç ve enerji verir."]},
+ {tr:"İşkembe",en:"Tripe soup",img:"img/s_iskembe.jpg",p:[220,330,480,610],b:["Sindirimi düzenlemeye yardımcı olur.","Mideyi rahatlatır.","Hazmı kolaylaştırır.","Bağışıklığı destekler."]},
+ {tr:"Çürük",en:"Çürük soup",img:"img/s_curuk.jpg",p:[280,430,590,790],b:["Geleneksel Maraş lezzeti.","Protein kaynağıdır.","Güç ve enerji verir.","Doyurucu ve besleyicidir."]},
+ {tr:"Mercimek",en:"Red lentil soup",img:"img/s_mercimek.jpg",p:[140,200,null,null],b:["Vitamin ve mineral deposudur.","Bağışıklık sistemini güçlendirir.","Tok tutar, enerji verir.","Lif açısından zengindir."]},
+ {tr:"Ezogelin",en:"Lentil & bulgur soup",img:"img/s_ezo.jpg",p:[140,200,null,null],b:["Bitkisel protein ve lif kaynağı.","Sindirimi destekler.","Vitamin ve mineral içerir.","Hafif ve doyurucudur."]},
+ {tr:"Tavuk Suyu",en:"Chicken soup",img:"img/s_tavuk.jpg",p:[155,250,null,null],b:["Vücut direncini artırır.","Soğuk algınlığında iyi gelir.","Sindirimi kolaylaştırır.","Hafif ve besleyicidir."]},
+ {tr:"Kelle Söğüş",en:"Soup with sliced lamb's head meat",img:"img/s_sogus.jpg",cols:[["Yarım","180–200 gr"],["Tam","380–400 gr"]],p:[520,950],b:["Yüksek protein, düşük karbonhidrat.","Kolajen kaynağıdır.","Kas gelişimini destekler.","Doyurucu ve hafiftir."]}];
+
+const S=[];
+S.push(ban('corba','Çorba Çeşitleri','Soups')+`<div class="cards">${SOUPS.map(scard).join('')}</div><div class="note">1,5 porsiyon bol tanelidir · The 1.5 portion comes with extra meat</div></section>`);
+S.push(ban('kebap','Kebaplar & Dürümler','Kebabs & Wraps')+feat({img:'img/24.jpg',k:'Ocakbaşı Klasiği',n:'Adana Kebap',e:'Spicy minced lamb kebab',d:'Zırhla kıyılmış kuzu eti ve kuyruk yağı, Maraş pul biberiyle yoğrulur; közün üstünde, geniş şişte pişer.',b:['Kaliteli protein kaynağıdır.','Demir ve B12 vitamini içerir.','Közde, yağından arınarak pişer.'],p:[['1 Porsiyon','200 gr',650],['1,5 Porsiyon','300 gr',870]]})
+ +sl('Kebaplar','Kebabs')+list([["1 Porsiyon","200 gr"],["1,5 Porsiyon","300 gr"]],[["Adana Kebap","Spicy minced lamb kebab",[650,870]],["Urfa Kebap","Mild minced lamb kebab",[650,870]],["Kuzu Şiş","Lamb shish kebab",[690,970]],["Patlıcanlı Kebap","Kebab with grilled eggplant",[590,810]],["Domates Kebap","Kebab with grilled tomatoes",[590,810]],["Alinazik","Lamb on smoky eggplant & yogurt",[750,930]],["Alinazik Şişten","Alinazik with lamb shish",[800,970]],["Izgara Köfte","Grilled meatballs",[460,640]],["Ciğer Şiş","Grilled liver shish",[670,950]],["Tavuk Pirzola","Grilled chicken chops",[420,580]],["Tavuk Kanat","Chicken wings · 330 / 500 gr",[420,580]]],66)
+ +card2('img/23.jpg','Alinazik','Köz patlıcanlı yoğurt üzerinde tereyağlı kuşbaşı · 750&nbsp;₺','50% 54%')
+ +sl('Dürümler','Wraps')+list([["1 Porsiyon","100 gr"],["1,5 Porsiyon","150 gr"]],[["Adana Dürüm","Adana kebab wrap",[340,510]],["Urfa Dürüm","Urfa kebab wrap",[340,510]],["Tavuk Şiş Dürüm","Chicken shish wrap",[240,360]],["Ciğer Şiş Dürüm","Liver shish wrap",[420,630]],["Çöp Şiş Dürüm","Small-cut lamb skewer wrap",[450,640]]],66)
+ +sl('Karışık Izgara','Mixed grill')+list([["Tek Kişilik","1 person"],["2 Kişilik","2 persons"]],[["Karışık Izgara","Mixed grill platter",[1100,2100]]],66)+`</section>`);
+S.push(ban('sac','Sac & Ocak Lezzetleri','From the Griddle & Hearth')+feat({img:'img/22.jpg',pos:'50% 72%',k:'Sacın Ustası',n:'Sac Kavurma',e:'Sac-seared meat · no onion',d:'Kuşbaşı et kendi yağında, kızgın sacda mühürlenir; biber ve domatesle cızırdayarak gelir.',b:['Yüksek protein, uzun tokluk.','Kas onarımı ve güç.'],p:[['1 Porsiyon','200 gr',690]]})
+ +sl('Kavurmalar','Sautés')+list([["1 Porsiyon","200 gr"]],[["Kuzu Sac Kavurma","Sac-seared lamb · no onion",[690]],["Tavuk Sac Kavurma","Sac-seared chicken · no onion",[440]],["Et Kavurma","Pan-roasted meat · no onion",[550]],["Çoban Kavurma","Shepherd's sauté · 130 gr",[550]]],66)
+ +sl('Kokoreç','Grilled lamb intestines')+list([["1 Porsiyon",""],["1,5 Porsiyon",""]],[["Kokoreç","Kokoreç portion",[710,1010]],["İzmir Kokoreç","İzmir-style kokoreç",[790,1180]]],66)
+ +card2('img/21.jpg','Ekmek Arası Kokoreç','Kokoreç in bread','50% 55%')
+ +sl('Ekmek Arası','In bread')+list([["Yarım","Half"],["3 Çeyrek","¾"],["Tam","Whole"]],[["Kokoreç","Kokoreç in bread",[350,520,670]],["Köfte","Meatballs in bread",[330,440,640]],["Sucuk","Turkish sausage in bread",[280,410,550]]],54)
+ +card2('img/28.jpg','Çiğ Köfte','Spicy bulgur patties, lettuce & lemon','50% 45%')
+ +sl('Çiğ Köfte','Spicy bulgur patties')+list([["Fiyat","Price"]],[["Yarım Porsiyon","Half · 6 pieces",[140]],["1 Porsiyon","Portion · 12 pieces",[220]],["1,5 Porsiyon","1.5 portion · 18 pieces",[320]],["Çiğ Köfte Dürüm","Çiğ köfte wrap · 100 gr",[140]]],66)+`</section>`);
+S.push(ban('ev','Ev Yemekleri & Mezeler','Home-Style Dishes & Meze')
+ +sl('Ev Yemekleri','Home-style dishes')+list([["Az","Small"],["1 Porsiyon","Portion"],["1,5 Porsiyon","1.5 Portion"]],[["Pilav","Rice pilaf",[60,90,null]],["Taze Fasulye","Green bean stew",[160,220,null]],["Kuru Fasulye","White bean stew",[160,220,null]],["Tavuk Sote","Chicken sauté",[170,260,null]],["Arnavut Ciğeri","Albanian-style fried liver · 120 / 180 / 300 gr",[320,460,640]]],56)
+ +sl('Mezeler','Meze & sides')+list([["Az","Small"],["Tam","Full"]],[["Salata","Seasonal salad",[90,120]],["Cacık","Yogurt with cucumber",[90,120]],["Yoğurt","Yogurt",[90,120]],["Ezme","Spicy tomato ezme",[null,120]],["Domates Söğüş","Sliced tomatoes",[null,120]]],60)
+ +sl('Kiloluk','By the kilo · takeaway')+list([["Fiyat","Price"]],[["Kanat · 1 kg","Chicken wings, cooked",[750]],["Köfte · 1 kg","Meatballs, cooked",[2000]],["Pirzola · 1 kg","Chops, cooked",[650]],["Çiğ Köfte · 1 kg","Spicy bulgur patties",[700]],["Çiğ Köfte · 500 gr","Spicy bulgur patties",[350]]],66)
+ +`<div class="cta"><div class="a">Geleneksel Lezzetlerin Buluşma Noktası</div><div class="b">Taze · Lezzetli · Doğal</div></div></section>`);
+S.push(ban('tatli','Tatlılar & İçecekler','Desserts & Drinks')+feat({img:'img/27.jpg',pos:'50% 42%',k:'Sıcak Servis',n:'Künefe',e:'Hot cheese pastry with pistachio',d:'Tel kadayıf arasında uzayan taze peynir tereyağında çıtırlaşır; şerbeti ve bol Antep fıstığıyla sıcacık gelir.',b:['Bol Antep fıstığıyla.','Siparişle, taze pişer.'],p:[['Porsiyon','Portion',230]]})
+ +sl('Tatlılar','Desserts')+list([["Fiyat","Price"]],[["Fıstıklı Antep Katmeri","Antep katmer with pistachio",[350]],["Burma Kadayıf","Rolled shredded pastry",[200]],["Sütlaç","Baked rice pudding",[210]],["Fındıklı Sütlaç","Rice pudding with hazelnuts",[230]],["Şambali","Semolina cake with syrup",[200]]],66)
+ +`<div id="icecek"></div>`+sl('Sıcak İçecekler','Hot drinks')+[["Çay","","Turkish tea",30],["Türk Kahvesi","","Turkish coffee",100],["Nescafé Classic","","Instant coffee",100]].map(dr).join('')
+ +sl('Soğuk İçecekler','Cold drinks')+[["Ayran","300 ml","Yogurt drink",70],["Ayran","1 lt","Yogurt drink",140],["Acılı Şalgam","300 ml","Spicy turnip juice",90],["Acısız Şalgam","300 ml","Mild turnip juice",90],["Kola","330 ml","Cola",90],["Kola","1 lt","Cola",140],["Fanta","330 ml","Orange soda",90],["Fanta","1 lt","Orange soda",140],["Sprite","330 ml","Lemon-lime soda",90],["Uludağ Gazoz","250 ml","Soda pop",90],["Uludağ Limonata","330 ml","Lemonade",90],["Cappy Şeftali","330 ml","Peach juice",90],["Cappy Kayısı","330 ml","Apricot juice",90],["Cappy Karışık","330 ml","Mixed fruit juice",90],["Fuse Tea Şeftali","330 ml","Peach iced tea",90],["Fuse Tea Limon","330 ml","Lemon iced tea",90],["Su","","Water",30]].map(dr).join('')+`</section>`);
+document.getElementById('m').innerHTML=S.join('');
+
+const NAV=[['corba','Çorbalar'],['kebap','Kebaplar'],['sac','Sac & Kokoreç'],['ev','Ev Yemekleri'],['tatli','Tatlılar'],['icecek','İçecekler']];
+const nav=document.getElementById('nav');nav.innerHTML=NAV.map(([i,t])=>`<a href="#${i}">${t}</a>`).join('');
+const links=[...nav.children];
+function spy(){let cur=0;NAV.forEach(([i],k)=>{if(document.getElementById(i).getBoundingClientRect().top<90)cur=k});
+ links.forEach((a,k)=>a.classList.toggle('on',k==cur));const a=links[cur];if(a.offsetLeft<nav.scrollLeft||a.offsetLeft+a.offsetWidth>nav.scrollLeft+nav.clientWidth)nav.scrollTo({left:a.offsetLeft-12,behavior:'smooth'})}
+addEventListener('scroll',spy,{passive:true});spy();
+</script>
+</body>
+</html>
